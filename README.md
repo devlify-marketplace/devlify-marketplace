@@ -95,10 +95,10 @@ I focus on dependable full-stack products, applied AI/ML, developer tools, and r
 ### Recently active
 <!-- RECENT:START -->
 - [**devlify-vectordb**](https://github.com/devlify-marketplace/devlify-vectordb) `Go`: High-performance vector database for AI applications
+- [**naira-exchange-rate-forecasting-using-long-short-term-memory-networks**](https://github.com/devlify-marketplace/naira-exchange-rate-forecasting-using-long-short-term-memory-networks) `Python`: Naira Exchange Rate Forecasting Using Long Short-Term Memory Networks
 - [**badge-hunt**](https://github.com/devlify-marketplace/badge-hunt)
 - [**foodwagon**](https://github.com/devlify-marketplace/foodwagon) `CSS`: Food delivery platform
 - [**event-ticketing-system-with-qr-based-duplicate-prevention**](https://github.com/devlify-marketplace/event-ticketing-system-with-qr-based-duplicate-prevention) `Python`: Event Ticketing System with QR-Based Duplicate Prevention
-- [**california-housing-spatial-intervals**](https://github.com/devlify-marketplace/california-housing-spatial-intervals) `Jupyter Notebook`
 <!-- RECENT:END -->
 <div align="center"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg"><img src="./assets/divider.svg" width="100%" alt="" /></picture></div>
 
